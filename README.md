@@ -11,6 +11,7 @@ PHP client for the [Evita Multe API](https://evita-multe.it/en/italian-license-p
 ## Install
 
 ```bash
+composer config repositories.evita-multe vcs https://github.com/gondas33/evita-multe-php
 composer require gondas33/evita-multe-php:dev-main
 ```
 
