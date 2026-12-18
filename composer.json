@@ -1,0 +1,13 @@
+{
+    "name": "gondas33/evita-multe-php",
+    "description": "PHP client for the Evita Multe API: Italian vehicle data by license plate (motor insurance, inspection history with mileage, Euro class, road tax) and VIN lookup.",
+    "type": "library",
+    "keywords": ["italy", "license plate", "targa", "vehicle data", "insurance", "rca", "revisione", "mileage", "vin", "bollo"],
+    "homepage": "https://evita-multe.it/en/italian-license-plate-api",
+    "license": "MIT",
+    "authors": [{"name": "Evita Multe", "homepage": "https://evita-multe.it/"}],
+    "support": {"issues": "https://github.com/gondas33/evita-multe-php/issues", "source": "https://github.com/gondas33/evita-multe-php", "docs": "https://api.evita-multe.it/portal/docs?lang=en"},
+    "require": {"php": ">=8.1", "ext-curl": "*", "ext-json": "*"},
+    "autoload": {"psr-4": {"EvitaMulte\\": "src/"}},
+    "scripts": {"test": "php tests/run.php"}
+}
